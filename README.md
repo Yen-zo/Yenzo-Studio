@@ -24,4 +24,4 @@ Add future projects by duplicating the project article in `index.html` and placi
 
 ## Credits
 
-The checklist is an unofficial fan project. Stardew Valley and Stardew Valley Expanded assets belong to their respective creators. The checklist's day and night header backgrounds are from [Pixel Parallax Backgrounds Lite by Willosuna](https://willosuna.itch.io/pixel-parallax-backgrounds-lite).
+The checklist is an unofficial fan project. Stardew Valley and Stardew Valley Expanded assets belong to their respective creators. See the [checklist artwork and font credits](https://github.com/Yen-zo/SVExpandedChecklist#sources-and-artwork).
