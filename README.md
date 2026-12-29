@@ -4,9 +4,9 @@ A portfolio of websites and tools built by Yenzo.
 
 [View the portfolio](https://yen-zo.github.io/Yenzo-Studio/)
 
-## Stardew Valley Expanded Bundle Checklist
+## Stardew Valley Checklist
 
-A free, unofficial companion for completing the Community Center in Stardew Valley Expanded. Track all 30 bundles, filter by season, see item sources, switch between normal and hard mode, and include the optional Missing Bundle. Progress is saved locally in your browser.
+A free, unofficial checklist for Stardew Valley and Stardew Valley Expanded. Track standard, expanded, hard-mode, and remixed Community Center bundles or work toward vanilla Perfection. Filter by season, check wiki sources and rewards, and back up progress across devices.
 
 [Open the checklist](https://yen-zo.github.io/SVExpandedChecklist/) · [Source code](https://github.com/Yen-zo/SVExpandedChecklist)
 
@@ -14,7 +14,7 @@ A free, unofficial companion for completing the Community Center in Stardew Vall
 
 ![Desktop checklist in light mode](images/sve-checklist-light.png)
 
-<img src="images/sve-checklist-mobile.png" width="320" alt="Mobile checklist with hard mode and summer filter selected">
+<img src="images/sve-checklist-mobile.png" width="320" alt="Mobile checklist controls with hard mode and Summer selected">
 
 ## Run locally
 
