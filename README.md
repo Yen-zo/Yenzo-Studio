@@ -4,7 +4,7 @@ A portfolio of websites and tools built by Yenzo.
 
 [View the portfolio](https://yen-zo.github.io/Yenzo-Studio/)
 
-## Stardew Valley Checklist
+## Stardew Valley Modded Checklist
 
 A free, unofficial checklist for Stardew Valley and Stardew Valley Expanded. Track standard, expanded, hard-mode, and remixed Community Center bundles or work toward vanilla Perfection. Filter by season, check wiki sources and rewards, and back up progress across devices.
 
